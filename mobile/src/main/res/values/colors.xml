@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#121212</color>
+    <color name="surface">#1E1E1E</color>
+    <color name="text_primary">#EEEEEE</color>
+    <color name="text_secondary">#9E9E9E</color>
+    <color name="muted_cell">#2A2A2A</color>
+    <color name="muted_text">#6E6E6E</color>
+    <color name="green">#2E7D32</color>
+    <color name="green_light">#66BB6A</color>
+    <color name="green_dark">#1B5E20</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>

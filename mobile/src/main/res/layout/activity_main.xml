@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical"
+    android:padding="8dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnPrev"
+            style="@style/Widget.MaterialComponents.Button.TextButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:contentDescription="@string/prev_month_desc"
+            android:minWidth="48dp"
+            android:text="@string/prev_month"
+            android:textColor="@color/text_primary"
+            android:textSize="24sp" />
+
+        <TextView
+            android:id="@+id/tvMonth"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:textColor="@color/text_primary"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnNext"
+            style="@style/Widget.MaterialComponents.Button.TextButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:contentDescription="@string/next_month_desc"
+            android:minWidth="48dp"
+            android:text="@string/next_month"
+            android:textColor="@color/text_primary"
+            android:textSize="24sp" />
+
+        <Button
+            android:id="@+id/btnExit"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:text="@string/exit"
+            android:textColor="@color/text_primary" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingTop="4dp"
+        android:paddingBottom="4dp">
+
+        <TextView
+            style="@style/WeekdayHeader"
+            android:text="@string/sun" />
+
+        <TextView
+            style="@style/WeekdayHeader"
+            android:text="@string/mon" />
+
+        <TextView
+            style="@style/WeekdayHeader"
+            android:text="@string/tue" />
+
+        <TextView
+            style="@style/WeekdayHeader"
+            android:text="@string/wed" />
+
+        <TextView
+            style="@style/WeekdayHeader"
+            android:text="@string/thu" />
+
+        <TextView
+            style="@style/WeekdayHeader"
+            android:text="@string/fri"
+            android:textColor="@color/muted_text" />
+
+        <TextView
+            style="@style/WeekdayHeader"
+            android:text="@string/sat"
+            android:textColor="@color/muted_text" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/calendarGrid"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical" />
+</LinearLayout>

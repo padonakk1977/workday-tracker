@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Рабочие дни</string>
+    <string name="worked_title">Был на работе</string>
+    <string name="exit">Выход</string>
+    <string name="prev_month">&lt;</string>
+    <string name="next_month">&gt;</string>
+    <string name="prev_month_desc">Предыдущий месяц</string>
+    <string name="next_month_desc">Следующий месяц</string>
+    <string name="sun">Вс</string>
+    <string name="mon">Пн</string>
+    <string name="tue">Вт</string>
+    <string name="wed">Ср</string>
+    <string name="thu">Чт</string>
+    <string name="fri">Пт</string>
+    <string name="sat">Сб</string>
+</resources>
